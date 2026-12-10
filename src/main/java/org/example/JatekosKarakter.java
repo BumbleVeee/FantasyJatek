@@ -1,13 +1,7 @@
 package org.example;
 
-public abstract class JatekosKarakter {
-    protected String nev;
-
+public abstract class JatekosKarakter extends AbstractKarakter {
     public JatekosKarakter(String nev) {
-        this.nev = nev;
+        super(nev);
     }
-
-    public abstract void bemutatkozik();
-
-    public abstract void tamad();
 }
